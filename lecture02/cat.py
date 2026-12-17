@@ -1,10 +1,15 @@
-i = 3
+def main():
+    n = get_number()
+    meow(n)
 
-# for i in [0, 1, 2]: # [] -> lista
+def get_number():
+    while True:
+        n = int(input("Insira o valor de n: "))
+        if n > 0:
+            return n
 
-for _ in range(3): 
-    print("meow")
+def meow(n):
+    for _ in range(n):
+        print("meow")
 
-    # _ indica uma variável que o código precisa pra contar até 3 do range, poderia ser nomeada i ou x, mas é uma conveção colocar o underline pra mostrar que é apenas uma variável pra rodar o loop
-
-print("meow\n" * 3, end="")
+main()
