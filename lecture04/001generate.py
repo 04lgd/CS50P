@@ -1,5 +1,5 @@
-# import random
 import random
+# from random import choice 
 
 coin = random.choice(["cara", "coroa"])
 print(coin)
